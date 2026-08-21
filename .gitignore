@@ -1,0 +1,61 @@
+# =========================
+# Python / Django
+# =========================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+*.sqlite3
+db.sqlite3
+
+.env
+.env.*
+!.env.example
+
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+
+*.log
+
+# Django
+staticfiles/
+media/
+
+# =========================
+# Node / React / Vite
+# =========================
+
+node_modules/
+frontend/node_modules/
+
+dist/
+frontend/dist/
+build/
+frontend/build/
+
+.vite/
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+
+*.tmp
+*.temp
